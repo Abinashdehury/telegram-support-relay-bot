@@ -10,4 +10,4 @@ MESSAGES_PER_MINUTE = "40"
 [[d1_databases]]
 binding = "DB"
 database_name = "telegram-support-relay-bot-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "c0ba0b68-4d47-45b8-8147-56667491ea10"
